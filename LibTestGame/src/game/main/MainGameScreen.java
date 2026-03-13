@@ -77,7 +77,7 @@ public class MainGameScreen extends AbstractGameScreen {
 
     @Override
     public Dimension screenSize() {
-        return new Dimension(1500, 1000);
+        return new Dimension(1366, 728);
     }
 
     /**
